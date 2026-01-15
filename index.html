@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>ASOMOVI | Asociación sin ánimo de lucro</title>
+  <meta name="description" content="ASOMOVI es una asociación sin ánimo de lucro que ejecuta programas sociales y administrativos en alianza con el Estado y el sector privado." />
+
+  <link rel="canonical" href="https://www.asomovi.org/" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="./imagen/logo.png" />
+
+  <!-- Open Graph / SEO avanzado -->
+  <meta property="og:title" content="ASOMOVI | Asociación sin ánimo de lucro" />
+  <meta property="og:description" content="Organización sin ánimo de lucro que ejecuta programas sociales, administrativos y comunitarios con transparencia y legalidad." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.asomovi.org/" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- AOS Animations CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="./css/estilos.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="#inicio">
+      <img src="imagen/logo.png" alt="Logo ASOMOVI" /> ASOMOVI
+    </a>
+
+    <nav>
+      <ul class="menu" id="menu">
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Abrir menú">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section id="inicio" class="hero" data-aos="fade-in">
+    <div class="slides">
+      <div class="slide active" style="background-image:url('./imagen/imagen1.jpg')"></div>
+      <div class="slide" style="background-image:url('./imagen/imagen2.jpg')"></div>
+      <div class="slide" style="background-image:url('./imagen/imagen3.jpg')"></div>
+      <div class="slide active" style="background-image:url('./imagen/imagen4.jpg')"></div>
+      <div class="slide" style="background-image:url('./imagen/imagen5.jpg')"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="container" data-aos="zoom-out">
+        <h1>Conectamos instituciones, comunidades y desarrollo social</h1>
+        <p>ASOMOVI ejecuta programas sociales y administrativos con transparencia, legalidad y compromiso con el interés público.</p>
+        <a href="#contacto" class="btn btn-primary">Contactar</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotros" data-aos="fade-right">
+    <div class="container">
+      <h2>Quiénes somos</h2>
+      <p>Somos una asociación sin ánimo de lucro que actúa como puente entre el Estado, la sociedad y el sector privado, ejecutando proyectos sociales, administrativos y comunitarios.</p>
+    </div>
+  </section>
+
+  <section id="servicios" data-bg="muted" data-aos="fade-left">
+    <div class="container">
+      <h2>Áreas de acción</h2>
+      <div class="grid grid-4">
+        <div class="card" data-aos="zoom-in" data-aos-delay="100"><i class="fa-solid fa-people-group"></i><h3>Atención social</h3><p>Programas para poblaciones vulnerables.</p></div>
+        <div class="card" data-aos="zoom-in" data-aos-delay="100"><i class="fa-solid fa-scale-balanced"></i><h3>Gestión administrativa</h3><p>Acompañamiento técnico institucional.</p></div>
+        <div class="card" data-aos="zoom-in" data-aos-delay="100"><i class="fa-solid fa-chalkboard-user"></i><h3>Capacitación</h3><p>Formación en gestión pública y social.</p></div>
+        <div class="card" data-aos="zoom-in" data-aos-delay="100"><i class="fa-solid fa-handshake-angle"></i><h3>Articulación</h3><p>Alianzas entre sector público y privado.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proyectos -->
+  <section id="proyectos" data-bg="muted" data-aos="fade-right" data-bg="muted">
+    <div class="container">
+      <h2 data-aos="fade-up">Proyectos y convenios</h2>
+      <div class="grid grid-3">
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+          <h3>Programas sociales</h3>
+          <p>Ejecución de proyectos de atención social, orientación ciudadana y acompañamiento comunitario.</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="200">
+          <h3>Convenios institucionales</h3>
+          <p>Alianzas con entidades públicas y privadas para la implementación de políticas públicas.</p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="300">
+          <h3>Fortalecimiento administrativo</h3>
+          <p>Apoyo técnico y administrativo para mejorar la gestión organizacional.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Transparencia -->
+  <section id="transparencia" data-aos="fade-left">
+    <div class="container">
+      <h2 data-aos="fade-up">Transparencia y legalidad</h2>
+      <p data-aos="fade-up" data-aos-delay="150">Nuestra labor se rige por principios de transparencia, responsabilidad social, eficiencia y legalidad. Todos los recursos son reinvertidos en el cumplimiento de nuestro objeto social.</p>
+      <div class="grid grid-3">
+        <div class="card" data-aos="zoom-in">Rendición de cuentas</div>
+        <div class="card" data-aos="zoom-in" data-aos-delay="100">Contratación transparente</div>
+        <div class="card" data-aos="zoom-in" data-aos-delay="200">Cumplimiento normativo</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Aliados -->
+  <section id="aliados" data-bg="muted" data-aos="zoom-in" data-bg="muted">
+    <div class="container">
+      <h2 data-aos="fade-up">Aliados estratégicos</h2>
+      <p data-aos="fade-up" data-aos-delay="150">Trabajamos junto a entidades públicas, privadas y organizaciones sociales.</p>
+      <div class="grid grid-4">
+        <div class="card" data-aos="zoom-in" data-aos-delay="100">Entidad pública</div>
+        <div class="card" data-aos="fade-up" data-aos-delay="100">Empresa privada</div>
+        <div class="card" data-aos="fade-up" data-aos-delay="200">Fundación aliada</div>
+        <div class="card" data-aos="fade-up" data-aos-delay="300">ONG colaboradora</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" data-aos="fade-up">
+    <div class="container contact-grid">
+      <div>
+        <h2>Contacto institucional</h2>
+        <p>Escríbenos o visítanos para conocer más sobre nuestros programas.</p>
+        <a href="mailto:contacto@asomovi.org" class="btn btn-primary">Enviar correo</a>
+      </div>
+      <div>
+        <iframe loading="lazy" src="https://www.google.com/maps?q=Bogotá,Colombia&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer data-aos="fade-up">
+  <div class="container footer-grid" data-aos="fade-up" data-aos-delay="100">
+    
+    <!-- Columna 1: Logo y descripción -->
+    <div>
+      <img src="./imagen/logo.png" alt="ASOMOVI Logo" class="footer-logo" />
+      <p>
+        Asociación sin ánimo de lucro <br>
+        comprometida con el desarrollo social y administrativo.
+      </p>
+    </div>
+
+    <!-- Columna 2: Enlaces -->
+    <div>
+      <strong>Enlaces</strong>
+      <ul>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+
+    <!-- Columna 3: Redes -->
+    <div>
+      <strong>Síguenos</strong><br />
+      <div class="footer-social">
+        <a href="#" target="_blank" aria-label="Instagram ASOMOVI">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <!-- <a href="#" aria-label="Facebook ASOMOVI">
+          <i class="fab fa-facebook"></i>
+        </a> -->
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Entidades reguladoras -->
+  <div class="footer-regulators" data-aos="fade-up" data-aos-delay="150">
+    <p class="regulators-title">
+      Entidad registrada y vigilada por
+    </p>
+
+    <div class="regulators-logos">
+      <img src="./imagen/camara-de-comercio-seeklogo.png" alt="Cámara de Comercio de Colombia">
+      <img src="./imagen/dian-colombia-seeklogo.png" alt="DIAN Colombia">
+      <img src="./imagen/images.png" alt="Ministerio del Interior Colombia">
+      <img src="./imagen/descarga.jpg" alt="Gobernación / Alcaldía">
+    </div>
+  </div>
+  <!-- Footer bottom -->
+  <div class="footer-bottom" data-aos="fade-in" data-aos-delay="200">
+    © 2026 ASOMOVI – Asociación Movimiento Vida. Todos los derechos reservados.
+  </div>
+</footer>
+
+<a href="https://wa.me/573000000000" target="_blank" class="whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+<script>
+  function toggleMenu() {
+    document.getElementById('menu').classList.toggle('active');
+  }
+
+  // Hero carousel
+  const slides = document.querySelectorAll('.slide');
+  let index = 0;
+
+  setInterval(() => {
+    slides[index].classList.remove('active');
+    index = (index + 1) % slides.length;
+    slides[index].classList.add('active');
+  }, 5000);
+</script>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+  AOS.init({
+    duration: 900,
+    once: false, // CLAVE
+    easing: 'ease-out-cubic'
+  });
+</script>
+
+</body>
+</html>
